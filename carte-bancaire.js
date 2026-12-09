@@ -34,7 +34,7 @@ for (let i=c.length ; i>=0; i--) {
 
 // Tentative code de vérification : 
 
-let numero = "4111 1111 1111 1111";
+const numero = "4111 1111 1111 1111";
 for (let i = numero.length - 1; i >= 0; i--) {
     console.log(numero.substring(i, i + 1));
-}
+}                   
