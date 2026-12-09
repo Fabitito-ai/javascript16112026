@@ -8,6 +8,22 @@
     let Fromage_râpé = Number(prompt("Combien de fromage rapé?"))
     let Yaourt_nature = Number(prompt("Combien de yogurt?"))
     let Jus_orange = Number(prompt("Combien d'orange jus?"))
+    //creation de liste  
+// Cette ligne crée le tableau inventaire. Chaque objet { } représente un produit.
+    let liste = [
+ // nom : texte affiché ; quantite : nombre saisi dans le prompt.
+    { nom: "Baguette", quantite: Baguette_tradition },
+    { nom: "Lait", quantite: Lait_demi_écrémé },
+    { nom: "eggs", quantite: Oeufs },
+    { nom: "apples", quantite: Pommes_Golden},
+    { nom: "Spaghetti", quantite: Spaghetti },
+    { nom: "fried chiken", quantite: Poulet_fermier },
+    { nom: "cheese", quantite: Fromage_râpé},
+    { nom: "Yogurt",quantite: Yaourt_nature },
+    { nom: "orange jus", quantite: Jus_orange},
+];
+// Affiche le tableau dans la console du navigateur.
+console.table(liste)
     
 
 //2. Prix de l'article
