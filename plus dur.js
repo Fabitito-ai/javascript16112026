@@ -39,3 +39,4 @@ let prix_total = prix_final1 + prix_final2 + prix_final3 + prix_final4 + prix_fi
 alert (prix_total);
 
 //5 Remise si prix > x
+// tests done by amin
